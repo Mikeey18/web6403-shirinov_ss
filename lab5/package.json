@@ -1,0 +1,15 @@
+{
+  "name": "la-maison-lab5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №5 - события, асинхронность, fetch",
+  "scripts": {
+    "start": "node server.js",
+    "api": "json-server --watch db.json --port 3001",
+    "dev": "concurrently \"npm run api\" \"npm start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "json-server": "^0.17.4"
+  }
+}

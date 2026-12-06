@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Ресторан La Maison - вкусная еда и уютная атмосфера">
+        <title>Меню - La Maison</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <script type="module" src="js/menu.js"></script>
+    <body>
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="brand" href="index.html">
+                    <img src="img/LOGO.png" alt="Логотип ресторана">
+                    <span>LA MAISON</span>
+                </a>
+                <nav class="nav" aria-label="Основная навигация">
+                    <a href="index.html" >ГЛАВНАЯ</a>
+                    <a href="menu.html" aria-current="page">МЕНЮ</a>
+                    <a href="about.html" >О НАС</a>
+                    <a href="booking.html" >БРОНЬ</a>
+                </nav>
+                <a class="button" href="booking.html">ЗАКАЗАТЬ СТОЛИК</a>
+            </div>
+        </header>
+        <main>
+            <section class="page-intro">
+                <div class="container">
+                    <div class="eyebrow">Выбор шеф-повара</div>
+                    <h1>Наше <span style="color:var(--color-accent)">меню</span></h1>
+                    <p>Любимые блюда из свежих продуктов - для любого настроения.</p>
+                </div>
+            </section>
+            <section class="section">
+                <div class="container">
+                    <div class="menu-grid" id="menu-grid"></div>
+                    <p class="menu-loader" id="menu-loader" aria-live="polite"></p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <span>© 2026 La Maison. Все права защищены.</span>
+                <span>Ежедневно · 10:00–23:00 · +999-888-76-54</span>
+            </div>
+        </footer>
+    </body>
+</html>
